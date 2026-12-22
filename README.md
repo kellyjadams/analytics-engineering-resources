@@ -68,6 +68,7 @@ Feel free to contribute to this list by adding links you've found helpful. Submi
     - Kimball Modeling (or dimension & fact modeling)
     - Use a Star Schema – Organize data into fact and dimension tables to improve query performance.
 - Partition & Cluster Large Tables – Partition by date and cluster by frequently filtered columns to speed up queries.  
+    - If you partition sales by order date and a correction to Monday's order arrives on Thursday, pick it up in Thursday's changes and update Monday's partition.
 - Documentation – Document the data models & metadata to keep schema and relationships clear.
 
 ### Style & Linters
